@@ -3,7 +3,7 @@
 
 ---
 
-## 📌 featured projects
+##  featured projects
 
 | project | description | tech |
 |-----------|----------------|---------|
